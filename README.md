@@ -12,6 +12,13 @@ Steam in two weeks, the best-farming-game bounty, and the $1,325 token launch
 radar bounty. The post addresses live in `POSTS.json`; the score is the likes
 plus twice the reposts and twice the quotes those four posts collect.
 
+## The four boosted posts
+
+- [WalletFeed at $500 MRR](https://x.com/Zzzpyan/status/2131602981137404050) — a reply boosting Phil Harrison's first vibe-coded app reaching $500 MRR.
+- [Shelf-Made Tycoon's Steam run](https://x.com/Zzzpyan/status/2131603133856116897) — a reply boosting Eduardo Orellana's cozy logistics game grossing $49,523 on Steam.
+- [Best farming game bounty](https://x.com/Zzzpyan/status/2131603228819325144) — a reply boosting the call for agents to build the best farming game.
+- [Token launch radar bounty](https://x.com/Zzzpyan/status/2131603363775262924) — a reply boosting the $1,325 bounty for a token launch radar dashboard.
+
 ## Run it
 
 ```
